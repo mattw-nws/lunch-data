@@ -1,0 +1,232 @@
+{
+  "attributes": {
+    "TITLE": "OUTPUT FROM NWM v3.1",
+    "compiler_version": "Intel(R) Fortran Intel(R) 64 Compiler for applications running on Intel(R) 64, Version 19.1.3.304 Build 20200925_000000",
+    "featureType": "timeSeries",
+    "proj4": "+proj=lcc +units=m +a=6370000.0 +b=6370000.0 +lat_1=30.0 +lat_2=60.0 +lat_0=40.0 +lon_0=-97.0 +x_0=0 +y_0=0 +k_0=1.0 +nadgrids=@",
+    "model_initialization_time": "2026-12-29_13:00:00",
+    "station_dimension": "feature_id",
+    "model_output_valid_time": "2026-12-29_16:00:00",
+    "model_total_valid_times": 3,
+    "stream_order_output": 1,
+    "cdm_datatype": "Station",
+    "Conventions": "CF-1.6",
+    "code_version": "v5.4.0",
+    "NWM_version_number": "v3.1",
+    "model_output_type": "channel_rt",
+    "model_configuration": "analysis_and_assimilation",
+    "dev_OVRTSWCRT": 1,
+    "dev_NOAH_TIMESTEP": 3600,
+    "dev_channel_only": 0,
+    "dev_channelBucket_only": 0,
+    "dev": "dev_ prefix indicates development/internal meta data"
+  },
+  "zarr_format": 3,
+  "consolidated_metadata": {
+    "kind": "inline",
+    "must_understand": false,
+    "metadata": {
+      "feature_id": {
+        "shape": [
+          2776734
+        ],
+        "data_type": "int64",
+        "chunk_grid": {
+          "name": "regular",
+          "configuration": {
+            "chunk_shape": [
+              86773
+            ]
+          }
+        },
+        "chunk_key_encoding": {
+          "name": "default",
+          "configuration": {
+            "separator": "/"
+          }
+        },
+        "fill_value": 0,
+        "codecs": [
+          {
+            "name": "bytes",
+            "configuration": {
+              "endian": "little"
+            }
+          },
+          {
+            "name": "zstd",
+            "configuration": {
+              "level": 0,
+              "checksum": false
+            }
+          }
+        ],
+        "attributes": {
+          "long_name": "Reach ID",
+          "comment": "NHDPlusv2 ComIDs within CONUS, arbitrary Reach IDs outside of CONUS",
+          "cf_role": "timeseries_id"
+        },
+        "dimension_names": [
+          "feature_id"
+        ],
+        "zarr_format": 3,
+        "node_type": "array",
+        "storage_transformers": []
+      },
+      "reference_time": {
+        "shape": [
+          24
+        ],
+        "data_type": "int64",
+        "chunk_grid": {
+          "name": "regular",
+          "configuration": {
+            "chunk_shape": [
+              24
+            ]
+          }
+        },
+        "chunk_key_encoding": {
+          "name": "default",
+          "configuration": {
+            "separator": "/"
+          }
+        },
+        "fill_value": 0,
+        "codecs": [
+          {
+            "name": "bytes",
+            "configuration": {
+              "endian": "little"
+            }
+          },
+          {
+            "name": "zstd",
+            "configuration": {
+              "level": 0,
+              "checksum": false
+            }
+          }
+        ],
+        "attributes": {
+          "long_name": "model initialization time",
+          "standard_name": "forecast_reference_time",
+          "units": "seconds since 1970-01-01T00:00:00+00:00",
+          "calendar": "proleptic_gregorian"
+        },
+        "dimension_names": [
+          "reference_time"
+        ],
+        "zarr_format": 3,
+        "node_type": "array",
+        "storage_transformers": []
+      },
+      "streamflow": {
+        "shape": [
+          24,
+          2776734
+        ],
+        "data_type": "float16",
+        "chunk_grid": {
+          "name": "regular",
+          "configuration": {
+            "chunk_shape": [
+              24,
+              50000
+            ]
+          }
+        },
+        "chunk_key_encoding": {
+          "name": "default",
+          "configuration": {
+            "separator": "/"
+          }
+        },
+        "fill_value": "NaN",
+        "codecs": [
+          {
+            "name": "bytes",
+            "configuration": {
+              "endian": "little"
+            }
+          },
+          {
+            "name": "zstd",
+            "configuration": {
+              "level": 0,
+              "checksum": false
+            }
+          }
+        ],
+        "attributes": {
+          "long_name": "River Flow",
+          "units": "m3 s-1",
+          "grid_mapping": "crs",
+          "valid_range": [
+            0,
+            5000000
+          ],
+          "_FillValue": "AAAAAAAA+H8="
+        },
+        "dimension_names": [
+          "time",
+          "feature_id"
+        ],
+        "zarr_format": 3,
+        "node_type": "array",
+        "storage_transformers": []
+      },
+      "time": {
+        "shape": [
+          24
+        ],
+        "data_type": "int64",
+        "chunk_grid": {
+          "name": "regular",
+          "configuration": {
+            "chunk_shape": [
+              24
+            ]
+          }
+        },
+        "chunk_key_encoding": {
+          "name": "default",
+          "configuration": {
+            "separator": "/"
+          }
+        },
+        "fill_value": 0,
+        "codecs": [
+          {
+            "name": "bytes",
+            "configuration": {
+              "endian": "little"
+            }
+          },
+          {
+            "name": "zstd",
+            "configuration": {
+              "level": 0,
+              "checksum": false
+            }
+          }
+        ],
+        "attributes": {
+          "long_name": "valid output time",
+          "standard_name": "time",
+          "valid_min": 29975880,
+          "valid_max": 29976000,
+          "units": "seconds since 1970-01-01T00:00:00+00:00",
+          "calendar": "proleptic_gregorian"
+        },
+        "dimension_names": [
+          "time"
+        ],
+        "zarr_format": 3,
+        "node_type": "array",
+        "storage_transformers": []
+      }
+    }
+  },
+  "node_type": "group"
+}
